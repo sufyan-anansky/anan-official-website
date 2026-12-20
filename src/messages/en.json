@@ -1,7 +1,7 @@
 {
   "brand": {
-    "name": "Anan",
-    "descriptor": "Sustainability"
+    "name": "Anan Sustainability Establishment for Communications and Information Technology",
+    "descriptor": ""
   },
   "hero": {
     "eyebrow": "Digital solutions for sustainability",
@@ -14,7 +14,7 @@
   "about": {
     "eyebrow": "About Us",
     "title": "Transforming ideas and operational challenges into scalable digital solutions.",
-    "description": "Anan Sustainability is a Saudi company specializing in providing integrated digital solutions. We help companies, entrepreneurs, and government entities adopt and accelerate digital transformation through the design and development of innovative technical solutions that contribute to improving business efficiency, automating processes, enhancing customer experience, and boosting growth and expansion.",
+    "description": "Anan Sustainability Establishment for Communications and Information Technology is a Saudi company specializing in providing integrated digital solutions. We help companies, entrepreneurs, and government entities adopt and accelerate digital transformation through the design and development of innovative technical solutions that contribute to improving business efficiency, automating processes, enhancing customer experience, and boosting growth and expansion.",
     "link": "See how we work",
     "visual": {
       "wordmark": "Anan",
@@ -240,7 +240,7 @@
     }
   },
   "features": {
-    "eyebrow": "Why Anan Sustainability ?",
+    "eyebrow": "Why Anan Sustainability Establishment for Communications and Information Technology ?",
     "title": "A tech partner that understands business, not just a service provider.",
     "description": "Thoughtful features help your team stay organized, collaborate confidently, and keep important work moving.",
     "cards": {
@@ -321,9 +321,9 @@
     "title": "Let’s talk about what you’re building.",
     "description": "Tell us a little about your goals. We’ll explore how a practical digital solution can support your team.",
     "contactInfo": {
-      "phone": "+966 592 694 488",
+      "phone": "+966 59 327 4235",
       "mail": "info@anansky.net",
-      "location": "Kingdom of Saudi Arabia - Riyadh"
+      "location": "8806 King Khalid Branch Rd, Al Asimah Dist, 5261, Riyadh 13714, Saudi Arabia"
     },
     "sideNote": "A clear conversation is a good place to start.",
     "form": {
@@ -373,9 +373,11 @@
     "hint": "Drag the orbs"
   },
   "footer": {
-    "brandHome": "Anan Sustainability home",
+    "brandHome": "Anan Sustainability Establishment for Communications and Information Technology home",
     "description": "Practical digital solutions that help businesses move sustainability forward.",
     "tagline": "Built for business. Designed for lasting impact.",
+    "phoneLabel": "Phone",
+    "addressLabel": "Address",
     "columns": {
       "company": "Company",
       "connect": "Connect",
@@ -392,7 +394,7 @@
       "sustainability": "Sustainability",
       "ourApproach": "Our approach"
     },
-    "copyright": "© Anan Sustainability. All rights reserved.",
+    "copyright": "© Anan Sustainability Establishment for Communications and Information Technology. All rights reserved.",
     "backToTop": "Back to top",
     "social": { "linkedin": "LinkedIn" }
   },
@@ -403,7 +405,7 @@
     "listLabel": "Frequently asked questions",
     "items": {
       "solutions": {
-        "question": "What does Anan Sustainability build?",
+        "question": "What does Anan Sustainability Establishment for Communications and Information Technology build?",
         "answer": "We build practical digital products and SaaS solutions that help organizations manage sustainability work, make sense of their data, and improve day-to-day business processes."
       },
       "fit": {
@@ -435,7 +437,7 @@
     "loading": "Loading"
   },
   "navigation": {
-    "companyName": "Anan Sustainability",
+    "companyName": "Anan Sustainability Establishment for Communications and Information Technology",
     "mainNavigation": "Main navigation",
     "home": "Home",
     "about": "About",
@@ -458,7 +460,7 @@
     "notFound": "This page could not be found."
   },
   "metadata": {
-    "title": "Anan Sustainability",
+    "title": "Anan Sustainability Establishment for Communications and Information Technology",
     "description": "SaaS solutions for businesses building a more sustainable future."
   }
 }

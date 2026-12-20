@@ -246,13 +246,13 @@ export function Navbar() {
       <LiquidGlassFilters />
 
       <div
-        className="navbar-glass-pill container-shell relative flex min-h-navbar items-center justify-between gap-md lg:mx-auto lg:mt-sm lg:grid lg:min-h-[calc(var(--navbar-height)-var(--space-md))] lg:max-w-7xl lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] lg:rounded-full lg:px-lg lg:shadow-[var(--shadow-navigation-glass)]"
+        className="navbar-glass-pill container-shell relative flex min-h-navbar items-center justify-between gap-md lg:mx-auto lg:mt-sm lg:grid lg:min-h-[calc(var(--navbar-height)-var(--space-md))] lg:max-w-7xl lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:rounded-full lg:px-lg lg:shadow-[var(--shadow-navigation-glass)]"
         onPointerMove={handlePillPointerMove}
         onPointerLeave={handlePillPointerLeave}
       >
         <Link
           href="/#hero"
-          className="inline-flex min-h-touch w-fit items-center gap-md rounded-lg px-md py-sm no-underline lg:px-xl lg:py-md"
+          className="inline-flex min-h-touch max-w-full items-center gap-md rounded-lg px-md py-sm no-underline lg:px-md lg:py-md xl:px-xl"
           aria-label={t("companyName")}
           onClick={() => handleSectionNavigate("hero")}
         >
@@ -279,7 +279,7 @@ export function Navbar() {
                 >
                   <Link
                     href={`#${id}`}
-                    className="relative isolate inline-flex min-h-touch items-center rounded-full px-lg font-body text-body-md text-text-muted transition-colors hover:bg-white/5 hover:text-text-pure focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-[3px] aria-[current=location]:text-text-pure"
+                    className="relative isolate inline-flex min-h-touch items-center rounded-full px-md font-body text-body-md text-text-muted transition-colors hover:bg-white/5 hover:text-text-pure focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-[3px] aria-[current=location]:text-text-pure xl:px-lg"
                     aria-current={isActive ? "location" : undefined}
                     onClick={() => handleSectionNavigate(id)}
                   >

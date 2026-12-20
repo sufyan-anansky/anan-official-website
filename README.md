@@ -1,6 +1,6 @@
-# Anan Sustainability
+# Anan Sustainability Establishment for Communications and Information Technology
 
-A bilingual, Arabic-first single-page website for Anan Sustainability.
+A bilingual, Arabic-first single-page website for Anan Sustainability Establishment for Communications and Information Technology.
 
 ## Requirements
 
