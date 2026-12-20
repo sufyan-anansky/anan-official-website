@@ -59,7 +59,7 @@ export function Contact() {
                     <Icon aria-hidden="true" className="h-5 w-5" />
                   </span>
                   <span
-                    dir={"ltr"}
+                    dir={key === "location" ? undefined : "ltr"}
                     className={`pt-xs text-body-md text-text-pure ${
                       isRtl ? "font-arabic" : "font-body"
                     }`}

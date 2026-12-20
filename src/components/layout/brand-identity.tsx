@@ -27,26 +27,28 @@ export function BrandIdentity({
         />
       </span>
       <span
-        className={`flex min-w-0 flex-col gap-2xs text-start ${locale === "ar" ? "font-arabic" : ""}`}
+        className={`flex w-[10.5rem] shrink-0 flex-col gap-2xs text-start sm:w-[13rem] lg:w-[13.5rem] xl:w-[16rem] ${locale === "ar" ? "font-arabic" : ""}`}
       >
         <span
           className={`font-semibold leading-tight text-text-pure ${
             locale === "ar"
-              ? "font-arabic text-body-lg"
-              : "font-display text-headline-sm"
+              ? "font-arabic text-body-sm sm:text-body-md"
+              : "font-display text-body-sm sm:text-body-md"
           }`}
         >
           {name}
         </span>
-        <span
-          className={`leading-tight text-primary ${
-            locale === "ar"
-              ? "font-arabic text-body-sm"
-              : "font-mono text-label-mono-sm uppercase tracking-[0.18em]"
-          }`}
-        >
-          {descriptor}
-        </span>
+        {descriptor ? (
+          <span
+            className={`leading-tight text-primary ${
+              locale === "ar"
+                ? "font-arabic text-body-sm"
+                : "font-mono text-label-mono-sm uppercase tracking-[0.18em]"
+            }`}
+          >
+            {descriptor}
+          </span>
+        ) : null}
       </span>
     </>
   );

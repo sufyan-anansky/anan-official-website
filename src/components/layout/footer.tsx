@@ -10,13 +10,16 @@ import {
   type MotionValue,
   type Variants,
 } from "framer-motion";
-import { ArrowUpRight, Leaf } from "lucide-react";
+import { ArrowUpRight, Leaf, MapPin, Phone } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useRef } from "react";
 import { BrandIdentity } from "@/components/layout/brand-identity";
 import { Link } from "@/i18n/navigation";
 
 const LINKEDIN_URL = "https://www.linkedin.com/company/anansky";
+const PHONE_HREF = "tel:+966593274235";
+const MAPS_HREF =
+  "https://www.google.com/maps/search/?api=1&query=8806+King+Khalid+Branch+Rd,+Al+Asimah+Dist,+5261,+Riyadh+13714,+Saudi+Arabia";
 
 const footerColumns = [
   {
@@ -245,6 +248,7 @@ function FooterLandscape({
 export function Footer() {
   const locale = useLocale();
   const t = useTranslations("footer");
+  const contact = useTranslations("contact");
   const brand = useTranslations("brand");
   const isRtl = locale === "ar";
   const reduceMotion = Boolean(useReducedMotion());
@@ -344,6 +348,38 @@ export function Footer() {
             >
               {t("description")}
             </p>
+
+            <ul className="mt-md flex max-w-sm flex-col gap-sm">
+              <li>
+                <a
+                  href={PHONE_HREF}
+                  aria-label={`${t("phoneLabel")}: ${contact("contactInfo.phone")}`}
+                  className={`inline-flex min-h-touch items-center gap-sm rounded-md text-text-muted transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary ${
+                    isRtl ? "font-arabic text-body-md" : "font-body text-body-md"
+                  }`}
+                >
+                  <Phone aria-hidden="true" className="h-4 w-4 shrink-0 text-primary" />
+                  <span dir="ltr">{contact("contactInfo.phone")}</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={MAPS_HREF}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${t("addressLabel")}: ${contact("contactInfo.location")}`}
+                  className={`inline-flex min-h-touch items-start gap-sm rounded-md text-text-muted transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary ${
+                    isRtl ? "font-arabic text-body-md" : "font-body text-body-md"
+                  }`}
+                >
+                  <MapPin
+                    aria-hidden="true"
+                    className="mt-1 h-4 w-4 shrink-0 text-primary"
+                  />
+                  <span>{contact("contactInfo.location")}</span>
+                </a>
+              </li>
+            </ul>
 
             <div className="mt-lg flex flex-wrap items-center gap-sm">
               <span className="inline-flex items-center gap-sm rounded-full border border-primary/20 bg-primary/5 px-md py-xs text-primary">
